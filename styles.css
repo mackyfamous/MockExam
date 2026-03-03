@@ -1,0 +1,32 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+body { margin: 0; background: #f6f7fb; color: #111; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 24px; }
+.card { background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 10px 20px rgba(0,0,0,.06); }
+h1 { margin: 0 0 8px; font-size: 22px; }
+.muted { color: #666; font-size: 14px; line-height: 1.4; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.spacer { flex: 1; }
+.btn { border: 0; padding: 10px 14px; border-radius: 12px; cursor: pointer; background: #111; color: #fff; font-weight: 650; }
+.btn.secondary { background: #e9e9ef; color: #111; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.pill { background: #f0f1f6; padding: 6px 10px; border-radius: 999px; font-size: 13px; }
+.pill.soft { background: #fafaff; border: 1px solid #ececf3; }
+.meta { margin-top: 14px; display: grid; gap: 8px; }
+.q { margin: 16px 0 10px; font-size: 18px; font-weight: 800; }
+.choices { display: grid; gap: 10px; margin: 12px 0 6px; }
+label.choice { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #ececf3; border-radius: 14px; padding: 12px; cursor: pointer; transition: background .15s, border-color .15s; }
+label.choice:hover { background: #fafaff; border-color: #dfe2ff; }
+input[type="radio"] { margin-top: 3px; }
+.feedback { margin-top: 12px; padding: 12px; border-radius: 14px; display: none; white-space: pre-wrap; }
+.feedback.ok { background: #ecfdf3; border: 1px solid #b7f3cc; }
+.feedback.no { background: #fff1f2; border: 1px solid #fecdd3; }
+.feedback.warn { background: #fff7ed; border: 1px solid #fed7aa; }
+.feedback .title { font-weight: 900; margin-bottom: 6px; }
+.review { margin-top: 14px; display: grid; gap: 10px; }
+.review-item { border: 1px solid #ececf3; border-radius: 14px; padding: 12px; background: #fff; }
+.review-item .top { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+.badge { font-size: 12px; padding: 4px 8px; border-radius: 999px; background: #f0f1f6; }
+.badge.ok { background: #ecfdf3; border: 1px solid #b7f3cc; }
+.badge.no { background: #fff1f2; border: 1px solid #fecdd3; }
+.hidden { display: none; }

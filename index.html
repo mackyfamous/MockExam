@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Exam</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" id="screenStart">
+      <h1>Mock Exam</h1>
+      <p class="muted" id="startHint"></p>
+
+      <div class="row">
+        <button class="btn" id="btnStart" disabled>Start</button>
+        <button class="btn secondary" id="btnShufflePreview" disabled>Shuffle Preview</button>
+        <span class="spacer"></span>
+        <span class="pill" id="pillCount">Loading…</span>
+      </div>
+
+      <div class="feedback" id="startFeedback">
+        <div class="title" id="startFeedbackTitle"></div>
+        <div id="startFeedbackBody"></div>
+      </div>
+
+      <div class="review hidden" id="previewList"></div>
+    </div>
+
+    <div class="card hidden" id="screenExam">
+      <div class="row">
+        <span class="pill" id="pillProgress">Question 1 / 1</span>
+        <span class="pill" id="pillScore">Score: 0</span>
+        <span class="pill" id="pillTimer">Time left: 03:00:00</span>
+        <span class="spacer"></span>
+        <button class="btn secondary" id="btnRestart">Restart</button>
+      </div>
+
+      <div class="meta">
+        <div class="pill soft" id="pillCategory">Category: —</div>
+        <div class="muted" id="directionsText">Directions: —</div>
+      </div>
+
+      <div class="q" id="qText">Question text</div>
+      <form id="choicesForm" class="choices"></form>
+
+      <div class="row" style="margin-top:12px;">
+        <button class="btn secondary" id="btnPrev" type="button">Previous</button>
+        <span class="spacer"></span>
+        <button class="btn" id="btnSubmit" type="button">Submit</button>
+        <button class="btn" id="btnNext" type="button" disabled>Next</button>
+      </div>
+
+      <div class="feedback" id="feedbackBox">
+        <div class="title" id="feedbackTitle"></div>
+        <div id="feedbackBody"></div>
+      </div>
+    </div>
+
+    <div class="card hidden" id="screenResult">
+      <h1>Results</h1>
+      <p class="muted" id="resultSummary"></p>
+
+      <div class="row" style="margin-top:10px;">
+        <button class="btn" id="btnRetry">Try Again (Randomize)</button>
+        <button class="btn secondary" id="btnBackToStart">Back</button>
+      </div>
+
+      <div class="review" id="reviewList"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
